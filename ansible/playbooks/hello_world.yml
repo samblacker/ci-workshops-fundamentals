@@ -2,11 +2,12 @@
 
 - name: A simple playbook
   hosts: localhost
-  vars:
-    name: Mr.T
+  # vars:
+  #   name: Mr.T
 
   tasks:
 
     - name: Say Hello
       debug:
-        msg: "Hello {{ name | default('you!') }}"
+        msg: "Hello {{ name }}"
+        #| default('you!') }}"
